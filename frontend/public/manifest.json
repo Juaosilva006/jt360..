@@ -1,0 +1,32 @@
+{
+  "short_name": "JT 360",
+  "name": "JT 360 — Grave. Edite. Compartilhe.",
+  "description": "Sistema de gestão de eventos 360°",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#6A00FF",
+  "background_color": "#0D0D0D",
+  "categories": ["business", "productivity", "video"]
+}

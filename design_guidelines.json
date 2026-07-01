@@ -1,0 +1,78 @@
+{
+  "theme": "Dark",
+  "archetype": "7 (Electric & Neon) combined with 5 (Luxury) for a clean, premium SaaS look",
+  "brand": {
+    "name": "JT 360",
+    "tagline": "GRAVE. EDITE. COMPARTILHE. EM 360°",
+    "logo_style": "Futuristic, condensed, technical italic ('JT 360' with circular ring around it, glowing neon purple)"
+  },
+  "colors": {
+    "background": "#0D0D0D",
+    "surface": "#2B0038",
+    "surface_secondary": "#1A0024",
+    "primary": "#6A00FF",
+    "primary_glow": "rgba(106, 0, 255, 0.5)",
+    "secondary": "#8A2BE2",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(106, 0, 255, 0.2)"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Rajdhani, Orbitron, sans-serif",
+      "style": "Futuristic, bold, tight tracking, uppercase for main titles"
+    },
+    "body": {
+      "font_family": "Plus Jakarta Sans, DM Sans, sans-serif",
+      "style": "Clean, highly legible, modern, tracking-normal"
+    }
+  },
+  "spacing_and_layout": {
+    "strategy": "Mobile-first PWA. Tap-friendly spacing on mobile, generous padding on desktop.",
+    "grid": "Bento-style layout for dashboard stats. Use gap-4 or gap-6.",
+    "pwa_specifics": "Bottom navigation bar for mobile screens (fixed, z-50), with glassmorphism to blend with dark backgrounds."
+  },
+  "components": {
+    "buttons": "Primary buttons: background #6A00FF, text #FFFFFF, rounded-md or rounded-full depending on context, subtle drop-shadow glow [drop-shadow-[0_0_8px_rgba(106,0,255,0.6)]].",
+    "cards": "Surface #2B0038, 1px solid border of #6A00FF/20, soft ambient shadow. No pure white backgrounds.",
+    "inputs": "Dark background (#0D0D0D or #1A0024), border #6A00FF/30, focus:ring-2 focus:ring-#6A00FF focus:outline-none.",
+    "navigation": "Desktop: Top sticky header with glassmorphism. Mobile: Bottom tab bar (bg-[#0D0D0D]/80 backdrop-blur-xl border-t border-[#6A00FF]/20).",
+    "video_placeholders": "Use dark containers with abstract purple wave imagery or 360 lens imagery to represent media before upload."
+  },
+  "motion_and_interaction": {
+    "hover": "Interactive elements scale slightly (scale-105 or -translate-y-1) with increased border opacity and stronger neon glow.",
+    "transitions": "Use Tailwind transition-all duration-300 ease-out for smooth interactions."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1654198340681-a2e0fc449f1b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBwdXJwbGUlMjBuZW9uJTIwd2F2ZXN8ZW58MHx8fHwxNzgyNzkzNDcwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract dark purple neon wave",
+        "category": "hero_background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1608186336271-53313eeaf864?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHwzNjAlMjBjYW1lcmElMjBsZW5zfGVufDB8fHx8MTc4Mjc5MzQ3MHww&ixlib=rb-4.1.0&q=85",
+        "description": "360 camera lens dark",
+        "category": "video_placeholder"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762047314578-af61947ebc5f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwzfHxldmVudCUyMGNvbmNlcnQlMjBjcm93ZCUyMG5lb258ZW58MHx8fHwxNzgyNzkzNDcwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Event concert crowd neon",
+        "category": "event_cover_placeholder"
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast": "Maintain WCAG AA standards. Ensure #FFFFFF text on #6A00FF and #2B0038 has sufficient contrast.",
+    "testing_attributes": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case (e.g., data-testid='login-button')."
+  },
+  "instructions_to_main_agent": [
+    "Import Google Fonts: Rajdhani (or Orbitron) for headings, and Plus Jakarta Sans (or DM Sans) for body.",
+    "Configure Tailwind with the provided custom colors: background, primary, surfaces.",
+    "Implement a responsive layout: Desktop gets a sidebar or top navbar, mobile gets a bottom tab navigation for PWA feel.",
+    "Build Shadcn components utilizing the dark theme variables. Override default borders with #6A00FF/20.",
+    "Add 'neon' glow effects to the primary logo 'JT 360' and main CTA buttons using Tailwind box-shadows.",
+    "Create the specific PWA UI components like an install prompt or full-screen mobile app shell.",
+    "Include data-testid on every interactive element (links, buttons, form fields, cards)."
+  ]
+}
